@@ -1,0 +1,27 @@
+{
+  "name": "email-signup-api",
+  "version": "1.0.0",
+  "description": "Google Apps Script API for email signups",
+  "scripts": {
+    "login": "clasp login",
+    "create": "clasp create --type sheets --title 'Email Signup API'",
+    "push": "clasp push",
+    "deploy": "clasp deploy --description 'Email Signup API'",
+    "deployments": "clasp deployments",
+    "open": "clasp open",
+    "open:webapp": "clasp open --webapp",
+    "logs": "clasp logs",
+    "setup": "npm run login && npm run create && npm run push && npm run deploy"
+  },
+  "keywords": [
+    "google-apps-script",
+    "email",
+    "api",
+    "signup"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@google/clasp": "^2.4.2"
+  }
+}

@@ -1,0 +1,8 @@
+**/**
+!Code.gs
+!appsscript.json
+.git/**
+node_modules/**
+.clasp.json
+example.html
+README.md

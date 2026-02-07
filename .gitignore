@@ -1,0 +1,15 @@
+# Clasp
+.clasp.json
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# OS
+.DS_Store
+Thumbs.db
+
+.clasp.json
